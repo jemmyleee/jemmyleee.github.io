@@ -106,8 +106,3 @@ Thanks for visiting — feel free to connect with me!
 - *(Coming Soon)*
 
 ---
-
-# 💻 Internships
-- *(Seeking Summer 2025 Internship Opportunities)*
-
----
