@@ -21,7 +21,7 @@ redirect_from:
 
 Hello, I'm **Jen-Wei Lee** — a former mathematics teacher turned machine learning enthusiast.
 
-I hold a Master’s degree in Data Science from **National Cheng Kung University**, where I specialized in **Computer Vision** and **Deep Learning**.  
+I am currently a **Machine Learning Engineer** at a startup. I hold a Master’s degree in Data Science from **National Cheng Kung University**, where I specialized in **Computer Vision** and **Deep Learning**.  
 My research interests include **adversarial attacks**, **image restoration**, and **model optimization**, combining rigorous mathematics with real-world AI applications.
 
 I have achieved top rankings in competitions at **NeurIPS**, **ICASSP**, **Jane Street** and **NTIRE**, and published research in top-tier conferences including **WACV** and **ICASSP**.  
