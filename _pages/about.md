@@ -99,10 +99,3 @@ Thanks for visiting — feel free to connect with me!
 # 📚 Education
 - 🎓 *2024 – Present*: Master’s in Data Science, National Cheng Kung University
 - 🎓 *2016 – 2020*: Bachelor’s in Mathematics, National Taiwan Normal University
-
----
-
-# 💬 Invited Talks
-- *(Coming Soon)*
-
----
